@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interface inspirada no Disney+ com carrosséis interativos, hubs das marcas, busca em tempo real, Minha Lista, troca de perfis e player cinematográfico." />
+  <meta name="theme-color" content="#090b13" />
+  <title>Disney+ | Filmes, Séries e Originais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@600;700;800&family=Orbitron:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090b13'/%3E%3Cpath d='M10 35 C20 14, 48 12, 54 27' fill='none' stroke='%2300d2ff' stroke-width='3.2' stroke-linecap='round'/%3E%3Ctext x='11' y='47' font-family='Georgia,serif' font-weight='700' font-size='21' fill='%23ffffff'%3ED%3C/text%3E%3Ctext x='32' y='45' font-family='sans-serif' font-weight='700' font-size='24' fill='%2300d2ff'%3E+%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Fixed Top Navigation Bar -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="navbar-left">
+      <a href="#home" class="brand-logo" id="nav-logo" aria-label="Disney+ Início">
+        <svg class="disney-logo-svg" viewBox="0 0 132 58" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="arcGrad" x1="8" y1="26" x2="116" y2="14" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#0063e5" stop-opacity="0.15" />
+              <stop offset="45%" stop-color="#2bb8ff" />
+              <stop offset="85%" stop-color="#e3f8ff" />
+              <stop offset="100%" stop-color="#ffffff" />
+            </linearGradient>
+          </defs>
+          <path d="M12 29 C30 5, 86 2, 111 23" stroke="url(#arcGrad)" stroke-width="2.6" stroke-linecap="round" />
+          <circle cx="111" cy="23" r="2.2" fill="#ffffff" />
+          <text x="10" y="47" fill="#ffffff" font-family="'Cinzel', Georgia, serif" font-weight="700" font-size="25" letter-spacing="0.5">Disney</text>
+          <path d="M113 28 V44 M105 36 H121" stroke="#00d2ff" stroke-width="3.2" stroke-linecap="round" />
+        </svg>
+      </a>
+
+      <nav class="nav-links" id="main-nav" aria-label="Navegação principal">
+        <a href="#home" class="nav-link active" data-route="home" id="nav-home">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3.17L2.6 10.7a1 1 0 0 0 .62 1.78H5v7.52a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1v-7.52h1.78a1 1 0 0 0 .62-1.78L12 3.17z"/>
+          </svg>
+          <span>INÍCIO</span>
+        </a>
+        <a href="#search" class="nav-link" data-route="search" id="nav-search">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="M20 20l-4.2-4.2"/>
+          </svg>
+          <span>PESQUISA</span>
+        </a>
+        <a href="#watchlist" class="nav-link" data-route="watchlist" id="nav-watchlist">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+          <span>MINHA LISTA</span>
+        </a>
+        <a href="#originals" class="nav-link" data-route="originals" id="nav-originals">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.5l2.85 5.95 6.55.9-4.78 4.55 1.18 6.5L12 17.25 6.2 20.4l1.18-6.5L2.6 9.35l6.55-.9L12 2.5z"/>
+          </svg>
+          <span>ORIGINAIS</span>
+        </a>
+        <a href="#movies" class="nav-link" data-route="movies" id="nav-movies">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M4 5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H4zm2 2h2v2H6V7zm0 4h2v2H6v-2zm0 4h2v2H6v-2zm10-8h2v2h-2V7zm0 4h2v2h-2v-2zm0 4h2v2h-2v-2zM10 7h4v10h-4V7z"/>
+          </svg>
+          <span>FILMES</span>
+        </a>
+        <a href="#series" class="nav-link" data-route="series" id="nav-series">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-6v2h3v2H7v-2h3v-2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2v10h16V6H4z"/>
+          </svg>
+          <span>SÉRIES</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="navbar-right">
+      <button type="button" class="kids-pill hidden" id="kids-active-pill" title="Sair do Modo Kids">
+        <span>KIDS</span>
+      </button>
+
+      <div class="profile-menu-wrapper" id="profile-menu-wrapper">
+        <button type="button" class="profile-trigger" id="profile-trigger" aria-haspopup="true" aria-expanded="false">
+          <span class="profile-name" id="active-profile-name">Você</span>
+          <span class="profile-avatar" id="active-profile-avatar" data-theme="blue">V</span>
+        </button>
+
+        <div class="profile-dropdown" id="profile-dropdown" role="menu">
+          <div class="profile-dropdown-profiles" id="dropdown-profile-list"></div>
+          <div class="dropdown-divider"></div>
+          <button type="button" class="dropdown-item" id="btn-open-profiles" role="menuitem">
+            <span>Trocar de perfil</span>
+          </button>
+          <a href="#watchlist" class="dropdown-item" role="menuitem">
+            <span>Minha Lista</span>
+          </a>
+          <button type="button" class="dropdown-item" id="btn-toggle-kids" role="menuitem">
+            <span id="dropdown-kids-label">Ativar Modo Kids</span>
+          </button>
+          <button type="button" class="dropdown-item" id="btn-clear-progress" role="menuitem">
+            <span>Limpar histórico</span>
+          </button>
+        </div>
+      </div>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer-nav" aria-label="Navegação móvel">
+      <a href="#home" class="mobile-nav-link" data-route="home">Início</a>
+      <a href="#search" class="mobile-nav-link" data-route="search">Pesquisa</a>
+      <a href="#watchlist" class="mobile-nav-link" data-route="watchlist">Minha Lista</a>
+      <a href="#originals" class="mobile-nav-link" data-route="originals">Originais</a>
+      <a href="#movies" class="mobile-nav-link" data-route="movies">Filmes</a>
+      <a href="#series" class="mobile-nav-link" data-route="series">Séries</a>
+    </nav>
+  </div>
+
+  <!-- Main Dynamic App Container -->
+  <main id="app-root" class="app-root" role="main"></main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <a href="#home" class="footer-logo" aria-label="Disney+">
+        <svg class="disney-logo-svg footer-logo-svg" viewBox="0 0 132 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 29 C30 5, 86 2, 111 23" stroke="#00d2ff" stroke-width="2.6" stroke-linecap="round" />
+          <text x="10" y="47" fill="#ffffff" font-family="'Cinzel', Georgia, serif" font-weight="700" font-size="25" letter-spacing="0.5">Disney</text>
+          <path d="M113 28 V44 M105 36 H121" stroke="#00d2ff" stroke-width="3.2" stroke-linecap="round" />
+        </svg>
+      </a>
+      <ul class="footer-links">
+        <li><a href="#home">Política de Privacidade</a></li>
+        <li><a href="#home">Proteção de Dados no Brasil</a></li>
+        <li><a href="#home">Contrato de Assinatura</a></li>
+        <li><a href="#home">Ajuda</a></li>
+        <li><a href="#home">Dispositivos Compatíveis</a></li>
+        <li><a href="#home">Sobre o Disney+</a></li>
+      </ul>
+      <p class="footer-copy">
+        Projeto de portfólio Front-End inspirado na experiência visual do Disney+. Todo o catálogo, sinopses e artes deste protótipo são originais e fictícios para fins educacionais e de demonstração no GitHub.
+      </p>
+      <p class="footer-copy-small">© 2026 Disney+ Clone UI · Desenvolvido com HTML5, CSS3 e JavaScript puro.</p>
+    </div>
+  </footer>
+
+  <!-- Profile Switcher Overlay -->
+  <div class="overlay-modal hidden" id="profile-overlay" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
+    <div class="profile-overlay-inner">
+      <div class="profile-overlay-header">
+        <svg class="disney-logo-svg" viewBox="0 0 132 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 29 C30 5, 86 2, 111 23" stroke="#00d2ff" stroke-width="2.6" stroke-linecap="round" />
+          <text x="10" y="47" fill="#ffffff" font-family="'Cinzel', Georgia, serif" font-weight="700" font-size="25" letter-spacing="0.5">Disney</text>
+          <path d="M113 28 V44 M105 36 H121" stroke="#00d2ff" stroke-width="3.2" stroke-linecap="round" />
+        </svg>
+        <button type="button" class="btn-secondary-outline" id="btn-close-profile-overlay">Fechar</button>
+      </div>
+      <h2 id="profile-modal-title" class="profile-overlay-title">Quem está assistindo?</h2>
+      <div class="profile-cards-grid" id="profile-cards-grid"></div>
+    </div>
+  </div>
+
+  <!-- Cinema Streaming Player Modal -->
+  <div class="player-modal hidden" id="player-modal" role="dialog" aria-modal="true" aria-label="Player de vídeo">
+    <div class="player-stage" id="player-stage">
+      <div class="player-backdrop-wrap">
+        <img id="player-backdrop-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E" alt="" class="player-backdrop-img" />
+        <div class="player-film-vignette"></div>
+        <div class="player-cinematic-bars"></div>
+      </div>
+
+      <!-- Simulated Subtitle Line -->
+      <div class="player-subtitle-box hidden" id="player-subtitle-box"></div>
+
+      <!-- Top Bar -->
+      <div class="player-top-bar">
+        <button type="button" class="player-back-btn" id="player-close-btn" aria-label="Voltar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 12H5M12 19l-7-7 7-7"/>
+          </svg>
+          <div class="player-title-meta">
+            <span class="player-title-main" id="player-title-main"></span>
+            <span class="player-title-sub" id="player-title-sub"></span>
+          </div>
+        </button>
+
+        <div class="player-top-badges">
+          <span class="tech-badge">4K ULTRA HD</span>
+          <span class="tech-badge">DOLBY ATMOS</span>
+        </div>
+      </div>
+
+      <!-- Center Status Indicator -->
+      <button type="button" class="player-center-play" id="player-center-play" aria-label="Reproduzir ou pausar">
+        <svg id="player-center-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+      </button>
+
+      <!-- Skip Intro Button -->
+      <button type="button" class="player-skip-intro hidden" id="player-skip-intro">
+        Pular abertura
+      </button>
+
+      <!-- Bottom Controls -->
+      <div class="player-controls">
+        <div class="player-progress-row">
+          <div class="player-timeline" id="player-timeline" role="slider" aria-label="Progresso do vídeo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+            <div class="player-timeline-buffered"></div>
+            <div class="player-timeline-filled" id="player-timeline-filled"></div>
+            <div class="player-timeline-thumb" id="player-timeline-thumb"></div>
+          </div>
+          <span class="player-time-display" id="player-time-display">00:00 / 00:00</span>
+        </div>
+
+        <div class="player-buttons-row">
+          <div class="player-buttons-left">
+            <button type="button" class="player-icon-btn" id="player-toggle-play" aria-label="Reproduzir ou pausar">
+              <svg viewBox="0 0 24 24" fill="currentColor" id="player-play-icon">
+                <path d="M6 5h4v14H6V5zm8 0h4v14h-4V5z"/>
+              </svg>
+            </button>
+            <button type="button" class="player-icon-btn" id="player-rewind-btn" aria-label="Voltar 10 segundos" title="Voltar 10s">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+                <path d="M3 3v5h5"/>
+                <text x="8.5" y="15.5" font-size="6.8" fill="currentColor" stroke="none" font-weight="700">10</text>
+              </svg>
+            </button>
+            <button type="button" class="player-icon-btn" id="player-forward-btn" aria-label="Avançar 10 segundos" title="Avançar 10s">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a9 9 0 1 1-3-6.7L21 8"/>
+                <path d="M21 3v5h-5"/>
+                <text x="8.5" y="15.5" font-size="6.8" fill="currentColor" stroke="none" font-weight="700">10</text>
+              </svg>
+            </button>
+            <div class="player-volume-group">
+              <button type="button" class="player-icon-btn" id="player-mute-btn" aria-label="Mutar ou desmutar">
+                <svg viewBox="0 0 24 24" fill="currentColor" id="player-volume-icon">
+                  <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                </svg>
+              </button>
+              <input type="range" id="player-volume-slider" class="player-volume-slider" min="0" max="100" value="80" aria-label="Volume" />
+            </div>
+          </div>
+
+          <div class="player-buttons-right">
+            <div class="player-cc-wrap">
+              <button type="button" class="player-icon-btn" id="player-cc-btn" aria-label="Áudio e legendas" title="Áudio e Legendas">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <path d="M7 12h4M7 15h8M13 12h4"/>
+                </svg>
+              </button>
+              <div class="player-cc-popover hidden" id="player-cc-popover">
+                <div class="cc-col">
+                  <h4>ÁUDIO</h4>
+                  <button type="button" class="cc-opt active" data-audio="pt">Português (Brasil)</button>
+                  <button type="button" class="cc-opt" data-audio="en">English (Original)</button>
+                  <button type="button" class="cc-opt" data-audio="es">Español (Latinoamérica)</button>
+                </div>
+                <div class="cc-col">
+                  <h4>LEGENDAS</h4>
+                  <button type="button" class="cc-opt active" data-sub="pt">Português (Brasil)</button>
+                  <button type="button" class="cc-opt" data-sub="en">English [CC]</button>
+                  <button type="button" class="cc-opt" data-sub="off">Desativadas</button>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="player-icon-btn" id="player-fullscreen-btn" aria-label="Tela cheia" title="Tela cheia">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
